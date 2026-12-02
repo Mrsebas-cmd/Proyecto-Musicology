@@ -1,0 +1,14 @@
+/* Siempre se importa de primero font externo de google */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
+
+/* reset basico */
+* {
+    margin: 0;
+    padding: 0;
+    /* el borde se calcula dentro de width y height */
+    box-sizing: border-box; 
+}
+
+
+
+
