@@ -19,17 +19,34 @@ header {
     padding: 15px;
     display: flex;
     justify-content: space-between; 
+    align-items: center;
+
 }
 /* estilos para las imagenes de header */
 
 .logo{
-    width: 90px;
+    padding-left: 40px;
+    width: 200px;
+    height: 60px;
     
 }
 .lupa {
-    height: 50px;
-    padding: 10px 10px;
+    padding-right : 40px;
+    height: 40px;
 }
+
+.hero{
+    background-image: url(../assets/images/background.png);
+    background-size: cover;
+    background-position: center;
+    min-height: 90vh ;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-left: 20px;
+    padding-bottom: 10px;
+}
+/* queda faltando delpunto 6 */
 
 
 
