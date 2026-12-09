@@ -10,7 +10,7 @@
 }
 /* Establecer los valores de body */
 body {
-    font-family: 'Montserrat' sans-serif; /*se define el tipo de letra importado al inicio para todo el body*/
+    font-family: 'Montserrat', sans-serif; /*se define el tipo de letra importado al inicio para todo el body*/
 
 }
 /* Estilos de header */
@@ -46,7 +46,42 @@ header {
     padding-left: 20px;
     padding-bottom: 10px;
 }
-/* queda faltando delpunto 6 */
+
+.hero-content{
+    max-width: 500px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-left: 40px;
+}
+.hero-content h1 {
+    font-size: 100px;
+    font-weight: 400;
+
+}
+.hero-content p {
+    width: 620px;
+    font-size: 30px;
+    font-family: 'Montserrat', sans-serif ;
+    margin-bottom: 20px;
+    margin-top: 2px;
+    font-weight: 300; /* grosor de la fuente*/
+}
+
+.btn{
+    width: 300px;
+    padding: 10px;
+    background-color: #ff6309;
+    font-family: 'Oswald', sans-serif;
+    border: 0px;
+    color: white;
+    font-size: 30px;
+    font-weight: 300;
+
+
+}
+/* queda faltando del punto 6 */
 
 
 
