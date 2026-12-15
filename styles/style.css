@@ -1,3 +1,4 @@
+/*|||||||||||  -----> ACTIVIDAD 1 <------  ||||||||||||*/
 /* Siempre se importa de primero font externo de google */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
 
@@ -13,6 +14,8 @@ body {
     font-family: 'Montserrat', sans-serif; /*se define el tipo de letra importado al inicio para todo el body*/
 
 }
+/*|||||||||||  -----> ACTIVIDAD 2 <------  ||||||||||||*/
+
 /* Estilos de header */
 header {
     background-color: #303030; /*se establecio el color de fondo*/
@@ -34,7 +37,6 @@ header {
     padding-right : 40px;
     height: 40px;
 }
-
 .hero{
     background-image: url(../assets/images/background.png);
     background-size: cover;
@@ -54,6 +56,7 @@ header {
     flex-direction: column;
     gap: 20px;
     margin-left: 40px;
+    display: block; 
 }
 .hero-content h1 {
     font-size: 100px;
@@ -64,9 +67,10 @@ header {
     width: 620px;
     font-size: 30px;
     font-family: 'Montserrat', sans-serif ;
-    margin-bottom: 20px;
+    margin-bottom: 30px;
     margin-top: 2px;
     font-weight: 300; /* grosor de la fuente*/
+
 }
 
 .btn{
@@ -78,10 +82,59 @@ header {
     color: white;
     font-size: 30px;
     font-weight: 300;
+    display: inline-block;
+}
+/*|||||||||||  -----> ACTIVIDAD 4 <------  ||||||||||||*/
 
+.dance-tour{
+    background-color: #ff6309;
+    color: white;
+    padding: 60px 20px;
+    
+}
+.dance-tour h2 {
+    display: flex;
+    justify-content: center;
+    font-family: 'Oswald', sans-serif ;
+    font-size: 50px;
+    margin-bottom: 20px;
 
 }
-/* queda faltando del punto 6 */
+.dance-tour > p {
+    max-width: 700px;
+    margin: 0 auto ;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.card-info {
+    background-color: #303030;
+    padding: 10px;
+    text-align: center;
+    max-width: 500px;
+}
+.card-info h3 {
+    margin: 10px 0;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.tour-card {
+    width: 300px;
+}
+
+.tour-card  img {
+    width: 100%;
+    display: block;
+
+}
+
+
 
 
 
