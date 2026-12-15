@@ -185,6 +185,33 @@ header {
     
 }
 
+footer {
+    display: flex;
+    justify-content: center;
+    padding: 20px;    
+    background-color: #ff6309;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+/* pulir  botones*/
+
+.btn,
+.pricing-card button {
+    cursor: pointer;
+}
+
+.btn:hover,
+.pricing-card button:hover {
+    background-color: #1abc9c;
+    opacity: 0.85;
+}
+
+p {
+    line-height: 1.5;
+}
+
 
 
 
